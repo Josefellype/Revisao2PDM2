@@ -1,0 +1,62 @@
+[
+  {
+    "nome": "Eduardo Nascimento",
+    "anoNascimento": 1993,
+    "altura": 1.77,
+    "massa": 76.8
+  },
+  {
+    "nome": "Camila Ribeiro",
+    "anoNascimento": 1997,
+    "altura": 1.64,
+    "massa": 58.1
+  },
+  {
+    "nome": "Thiago Oliveira",
+    "anoNascimento": 1989,
+    "altura": 1.83,
+    "massa": 84.6
+  },
+  {
+    "nome": "Larissa Mendes",
+    "anoNascimento": 1994,
+    "altura": 1.69,
+    "massa": 62.7
+  },
+  {
+    "nome": "Gustavo Carvalho",
+    "anoNascimento": 1986,
+    "altura": 1.74,
+    "massa": 79.3
+  },
+  {
+    "nome": "Aline Barbosa",
+    "anoNascimento": 2001,
+    "altura": 1.61,
+    "massa": 54.9
+  },
+  {
+    "nome": "Felipe Rodrigues",
+    "anoNascimento": 1992,
+    "altura": 1.81,
+    "massa": 86.2
+  },
+  {
+    "nome": "Beatriz Moreira",
+    "anoNascimento": 1999,
+    "altura": 1.67,
+    "massa": 61.5
+  },
+  {
+    "nome": "André Teixeira",
+    "anoNascimento": 1984,
+    "altura": 1.79,
+    "massa": 81.4
+  },
+  {
+    "nome": "Renata Freitas",
+    "anoNascimento": 1996,
+    "altura": 1.66,
+    "massa": 63.2
+  }
+]
